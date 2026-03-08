@@ -1,4 +1,4 @@
-# Touch Racer
+﻿# Touch Racer
 
 This is the source code of the **Touch Racer** project.
 
@@ -10,4 +10,4 @@ A link to the original website: 🌐 [touchracer.com](https://touchracer.com/)
 
 The license is GPL3 with exceptions for the original author of the project, for unpublished graphical assets (you can make your own private icons etc), and monetization code (advertising, in-app purchases, donations etc.).
 
-More details can be found in the [LICENSE](LICENSE) and [LICENSE_EXCEPTIONS](LICENSE_EXCEPTIONS) files.
+More details can be found in the [LICENSE](LICENSE) (this is a standart GPL3 copy), [LICENSE_EXCEPTIONS](LICENSE_EXCEPTIONS) and [CONTRIBUTING.md](CONTRIBUTING.md) files.
