@@ -1,0 +1,269 @@
+<ViewFlipper xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/viewFlipper"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"    
+    tools:context=".ActivityMain" >
+
+    <!--  <RelativeLayout
+        android:layout_width="match_parent"
+    	android:layout_height="match_parent"
+        android:paddingBottom="@dimen/activity_vertical_margin"
+    	android:paddingLeft="@dimen/activity_horizontal_margin"
+    	android:paddingRight="@dimen/activity_horizontal_margin"
+    	android:paddingTop="@dimen/activity_vertical_margin" >
+    
+     <TextView
+        android:id="@+id/textView1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/hello_world" />   
+
+          
+     <Button
+        android:id="@+id/button1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"        
+        android:layout_marginBottom="0dp"
+        android:layout_marginRight="0dp"
+        android:onClick="click"
+        android:text="Next>>" />
+     
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/webViewCont"       
+        android:layout_marginTop="7dp"
+        android:layout_marginRight="7dp"
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:layout_alignParentLeft="true"  
+        android:layout_toLeftOf="@+id/button1"
+        android:layout_alignParentBottom="true"
+        android:layout_below="@+id/textView1" >
+
+    </LinearLayout>        
+ 
+    </RelativeLayout> -->
+
+     <RelativeLayout
+        android:layout_width="match_parent"
+    	android:layout_height="match_parent"
+        android:paddingBottom="10dp"
+    	android:paddingLeft="13dp"
+    	android:paddingRight="13dp"
+    	android:paddingTop="10dp">
+    
+     <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/main_waiting" />   
+
+          
+     <Button
+        android:id="@+id/button2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentRight="true"        
+        android:layout_marginBottom="0dp"
+        android:layout_marginRight="0dp"
+        android:onClick="click"
+        android:minHeight="0dp" android:minWidth="0dp" 
+        android:text="Next>>" />
+     
+    <LinearLayout
+        android:orientation="horizontal"
+        android:id="@+id/main_waiting_web_view"       
+        android:layout_marginTop="10dp"        
+        android:layout_width="wrap_content"
+        android:layout_height="fill_parent"
+        android:layout_alignParentLeft="true"          
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/border"
+        android:layout_below="@+id/textView3" >
+
+    </LinearLayout>        
+ 
+    </RelativeLayout>
+    
+     
+      <RelativeLayout
+        android:layout_width="match_parent"
+    	android:layout_height="match_parent"    	
+         >
+    
+          
+              <RelativeLayout 
+              android:paddingBottom="3dp"
+    	android:paddingLeft="13dp"
+    	android:paddingRight="13dp"
+    	android:paddingTop="10dp"
+    	android:layout_width="match_parent"
+    	android:layout_height="match_parent">
+	      <TextView
+	        android:id="@+id/textView4"
+	        android:visibility="invisible"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="connection_established" />  
+	
+	       
+	      
+	          
+	     <Button
+	        android:id="@+id/button4_invis"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:visibility="invisible"
+	        android:layout_alignParentBottom="true"
+	        android:layout_alignParentRight="true"        
+	        android:layout_marginBottom="0dp"
+	        android:layout_marginRight="0dp"
+	        android:layout_marginLeft="-4dp"
+	        android:onClick="buttonGameStart"
+	        android:minHeight="0dp" android:minWidth="0dp" 
+	        android:text="Hide help and play>>" />
+	     
+	    <LinearLayout
+	        android:orientation="horizontal"
+	        android:id="@+id/main_connected_web_view"
+	        android:layout_marginTop="10dp"
+	        android:layout_marginRight="0dp"
+	        android:layout_marginBottom="1dp"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_below="@+id/textView4"
+	        android:layout_above="@+id/button4_invis"
+	        android:background="@drawable/border"
+	        android:layout_alignParentLeft="true"  
+	         >		      
+	        
+	    </LinearLayout>   
+	    
+	    
+	    
+	      </RelativeLayout>
+          
+          
+          
+          <ru.thelv.joy.LayoutCustomDraw	  
+			    android:layout_width="match_parent"
+			    android:layout_height="match_parent"			    
+			    android:orientation="horizontal"
+			    android:id="@+id/draw_layout"
+			>
+				        
+						    <LinearLayout		        
+						      	android:id="@+id/left_panel1"
+						    	android:layout_height="match_parent"
+						    	android:layout_width="0dp" 
+						    	android:layout_weight="1"
+						    	android:orientation="horizontal">
+						    	
+						    </LinearLayout>
+						    
+						     <LinearLayout
+						      	android:id="@+id/right_panel1"
+						    	android:layout_height="match_parent"
+						    	android:layout_width="0dp" 
+						    	android:layout_weight="1"
+						    	android:orientation="horizontal">        
+						    	
+						    </LinearLayout>
+						    
+			
+			
+			</ru.thelv.joy.LayoutCustomDraw>
+			          
+          
+          <RelativeLayout 
+              android:paddingBottom="3dp"
+    	android:paddingLeft="13dp"
+    	android:paddingRight="13dp"
+    	android:paddingTop="10dp"
+    	android:layout_width="match_parent"
+    	android:layout_height="match_parent">
+	      <TextView
+	        android:id="@+id/textView4"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:text="@string/main_connected" />  
+	
+	       
+	      
+	          
+	     <Button
+	        android:id="@+id/button4"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentBottom="true"
+	        android:layout_alignParentRight="true"        
+	        android:layout_marginBottom="0dp"
+	        android:layout_marginRight="-4dp"
+	        android:onClick="buttonGameStart"
+	        android:minHeight="0dp" android:minWidth="0dp" 
+	        android:text="Start playing >" />
+	     
+	       <Button
+	        android:id="@+id/button7"
+	        android:layout_width="wrap_content"
+	        android:layout_height="wrap_content"
+	        android:layout_alignParentBottom="true"
+	        android:layout_alignParentLeft="true"        
+	        android:layout_marginBottom="0dp"
+	        android:layout_marginRight="0dp"
+	        android:layout_marginLeft="-4dp"
+	        android:minHeight="0dp" android:minWidth="0dp" 
+	        android:onClick="buttonSettings"
+	        android:text="Settings" />
+	     
+	    <RelativeLayout
+	        android:id="@+id/betweenBtns"
+	        android:layout_width="5dp"
+	        android:layout_height="5dp"
+	        android:layout_alignParentBottom="true"
+		    android:layout_centerHorizontal="true"
+	         >	    
+	         
+	     </RelativeLayout>
+	       
+	    	        
+	        
+		         <Button
+		        android:id="@+id/button5"
+		        android:layout_width="wrap_content"
+		        android:layout_height="wrap_content"		             
+		        android:layout_marginBottom="0dp"
+		        android:layout_marginRight="0dp"		        
+		        android:layout_alignParentBottom="true"
+		        android:layout_toLeftOf="@+id/betweenBtns"
+		        android:onClick="scrollDown"
+		        android:minHeight="0dp" android:minWidth="0dp" 
+		        android:text="Scroll down" />
+		         
+		          <Button
+		        android:id="@+id/button6"
+		        android:layout_width="wrap_content"
+		        android:layout_height="wrap_content"		             
+		        android:layout_marginBottom="0dp"
+		        android:layout_marginLeft="0dp"
+		        android:layout_alignParentBottom="true"
+		        android:layout_toRightOf="@+id/betweenBtns"
+		        android:onClick="scrollTop"
+		        android:minHeight="0dp" android:minWidth="0dp" 
+		        android:text="Scroll up" />
+		          
+	       
+	     
+	  
+	    
+	    
+	    
+	      </RelativeLayout>
+    </RelativeLayout>
+    
+    
+</ViewFlipper>

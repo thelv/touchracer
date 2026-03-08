@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Touch Racer</string>
+    <string name="action_settings">Settings</string>
+    <string name="connection_type_choose"><b>Connection type</b></string>
+
+    <string-array name="pref_wheel_sensor_entries">
+        <item>Just an accelerometer (less accurate at fast rotations but have no delay for sure)</item>
+        <item>Accelerometer + Gyroscops (more accurate at fast rotations but may have delay)</item>
+    </string-array>
+    <string-array name="pref_wheel_sensor_entry_values">
+        <item>accelerometer</item>
+        <item>game_rotation_vector</item>
+    </string-array>
+
+    <string-array name="pref_pedals_throttle_scale_entries">
+        <item>Max level at 0 mm swipe</item>
+        <item>Max level at 1 mm swipe</item>
+        <item>Max level at 2 mm swipe</item>
+        <item>Max level at 3 mm swipe</item>
+        <item>Max level at 4 mm swipe</item>
+        <item>Max level at 5 mm swipe (for pro)</item>
+        <item>Max level at 6 mm swipe</item>
+        <item>Max level at 7 mm swipe</item>
+        <item>Max level at 8 mm swipe</item>
+        <item>Max level at 9 mm swipe</item>
+        <item>Max level at 10 mm swipe</item>
+        <item>Max level at 11 mm swipe</item>
+        <item>Max level at 12 mm swipe </item>
+        <item>Max level at 13 mm swipe</item>
+        <item>Max level at 14 mm swipe</item>
+        <item>Max level at 15 mm swipe</item>
+        <item>Max level at 16 mm swipe</item>
+        <item>Max level at 17 mm swipe</item>
+        <item>Max level at 18 mm swipe</item>
+        <item>Max level at 19 mm swipe</item>
+        <item>Max level at 20 mm swipe (default)</item>
+        <item>Max level at 21 mm swipe</item>
+        <item>Max level at 22 mm swipe</item>
+        <item>Max level at 23 mm swipe</item>
+        <item>Max level at 24 mm swipe</item>
+        <item>Max level at 25 mm swipe</item>
+        <item>Max level at 26 mm swipe</item>
+        <item>Max level at 27 mm swipe</item>
+        <item>Max level at 28 mm swipe</item>
+        <item>Max level at 29 mm swipe</item>
+        <item>Max level at 30 mm swipe</item>
+        <item>Max level at 31 mm swipe</item>
+        <item>Max level at 32 mm swipe</item>
+        <item>Max level at 33 mm swipe</item>
+        <item>Max level at 34 mm swipe</item>
+        <item>Max level at 35 mm swipe</item>
+        <item>Max level at 36 mm swipe</item>
+        <item>Max level at 37 mm swipe</item>
+        <item>Max level at 38 mm swipe</item>
+        <item>Max level at 39 mm swipe</item>
+        <item>Max level at 40 mm swipe</item>
+        <item>Max level at 41 mm swipe</item>
+        <item>Max level at 42 mm swipe</item>
+        <item>Max level at 43 mm swipe</item>
+        <item>Max level at 44 mm swipe</item>
+        <item>Max level at 45 mm swipe</item>
+        <item>Max level at 46 mm swipe</item>
+        <item>Max level at 47 mm swipe</item>
+        <item>Max level at 48 mm swipe</item>
+        <item>Max level at 49 mm swipe</item>
+        <item>Max level at 50 mm swipe</item>
+        <item>Max level at 51 mm swipe</item>
+        <item>Max level at 52 mm swipe</item>
+        <item>Max level at 53 mm swipe</item>
+        <item>Max level at 54 mm swipe</item>
+        <item>Max level at 55 mm swipe</item>
+        <item>Max level at 56 mm swipe</item>
+        <item>Max level at 57 mm swipe</item>
+        <item>Max level at 58 mm swipe</item>
+        <item>Max level at 59 mm swipe</item>
+        <item>Max level at 60 mm swipe</item>
+        <item>Max level at 61 mm swipe</item>
+        <item>Max level at 62 mm swipe</item>
+        <item>Max level at 63 mm swipe</item>
+        <item>Max level at 64 mm swipe</item>
+        <item>Max level at 65 mm swipe</item>
+        <item>Max level at 66 mm swipe</item>
+        <item>Max level at 67 mm swipe</item>
+        <item>Max level at 68 mm swipe</item>
+        <item>Max level at 69 mm swipe</item>
+        <item>Max level at 70 mm swipe</item>
+        <item>Max level at 71 mm swipe</item>
+        <item>Max level at 72 mm swipe</item>
+        <item>Max level at 73 mm swipe</item>
+        <item>Max level at 74 mm swipe</item>
+        <item>Max level at 75 mm swipe</item>
+        <item>Max level at 76 mm swipe</item>
+        <item>Max level at 77 mm swipe</item>
+        <item>Max level at 78 mm swipe</item>
+        <item>Max level at 79 mm swipe</item>
+        <item>Max level at 80 mm swipe</item>
+    </string-array>
+    <string-array name="pref_pedals_throttle_scale_entry_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>29</item>
+        <item>30</item>
+        <item>31</item>
+        <item>32</item>
+        <item>33</item>
+        <item>34</item>
+        <item>35</item>
+        <item>36</item>
+        <item>37</item>
+        <item>38</item>
+        <item>39</item>
+        <item>40</item>
+        <item>41</item>
+        <item>42</item>
+        <item>43</item>
+        <item>44</item>
+        <item>45</item>
+        <item>46</item>
+        <item>47</item>
+        <item>48</item>
+        <item>49</item>
+        <item>50</item>
+        <item>51</item>
+        <item>52</item>
+        <item>53</item>
+        <item>54</item>
+        <item>55</item>
+        <item>56</item>
+        <item>57</item>
+        <item>58</item>
+        <item>59</item>
+        <item>60</item>
+        <item>61</item>
+        <item>62</item>
+        <item>63</item>
+        <item>64</item>
+        <item>65</item>
+        <item>66</item>
+        <item>67</item>
+        <item>68</item>
+        <item>69</item>
+        <item>70</item>
+        <item>71</item>
+        <item>72</item>
+        <item>73</item>
+        <item>74</item>
+        <item>75</item>
+        <item>76</item>
+        <item>77</item>
+        <item>78</item>
+        <item>79</item>
+        <item>80</item>
+    </string-array>
+    <string-array name="pref_wheel_scale_entries">
+        <item>Max level at 1 degree</item>
+        <item>Max level at 2 degrees</item>
+        <item>Max level at 3 degrees</item>
+        <item>Max level at 4 degrees</item>
+        <item>Max level at 5 degrees</item>
+        <item>Max level at 6 degrees</item>
+        <item>Max level at 7 degrees</item>
+        <item>Max level at 8 degrees</item>
+        <item>Max level at 9 degrees</item>
+        <item>Max level at 10 degrees</item>
+        <item>Max level at 11 degrees</item>
+        <item>Max level at 12 degrees</item>
+        <item>Max level at 13 degrees</item>
+        <item>Max level at 14 degrees</item>
+        <item>Max level at 15 degrees</item>
+        <item>Max level at 16 degrees</item>
+        <item>Max level at 17 degrees</item>
+        <item>Max level at 18 degrees</item>
+        <item>Max level at 19 degrees</item>
+        <item>Max level at 20 degrees</item>
+        <item>Max level at 21 degrees</item>
+        <item>Max level at 22 degrees</item>
+        <item>Max level at 23 degrees</item>
+        <item>Max level at 24 degrees</item>
+        <item>Max level at 25 degrees</item>
+        <item>Max level at 26 degrees</item>
+        <item>Max level at 27 degrees</item>
+        <item>Max level at 28 degrees</item>
+        <item>Max level at 29 degrees</item>
+        <item>Max level at 30 degrees</item>
+        <item>Max level at 31 degrees</item>
+        <item>Max level at 32 degrees</item>
+        <item>Max level at 33 degrees</item>
+        <item>Max level at 34 degrees</item>
+        <item>Max level at 35 degrees</item>
+        <item>Max level at 36 degrees</item>
+        <item>Max level at 37 degrees</item>
+        <item>Max level at 38 degrees</item>
+        <item>Max level at 39 degrees</item>
+        <item>Max level at 40 degrees</item>
+        <item>Max level at 41 degrees</item>
+        <item>Max level at 42 degrees</item>
+        <item>Max level at 43 degrees</item>
+        <item>Max level at 44 degrees</item>
+        <item>Max level at 45 degrees</item>
+        <item>Max level at 46 degrees</item>
+        <item>Max level at 47 degrees</item>
+        <item>Max level at 48 degrees</item>
+        <item>Max level at 49 degrees</item>
+        <item>Max level at 50 degrees</item>
+        <item>Max level at 51 degrees</item>
+        <item>Max level at 52 degrees</item>
+        <item>Max level at 53 degrees</item>
+        <item>Max level at 54 degrees</item>
+        <item>Max level at 55 degrees</item>
+        <item>Max level at 56 degrees</item>
+        <item>Max level at 57 degrees</item>
+        <item>Max level at 58 degrees</item>
+        <item>Max level at 59 degrees</item>
+        <item>Max level at 60 degrees </item>
+        <item>Max level at 61 degrees</item>
+        <item>Max level at 62 degrees</item>
+        <item>Max level at 63 degrees</item>
+        <item>Max level at 64 degrees</item>
+        <item>Max level at 65 degrees</item>
+        <item>Max level at 66 degrees</item>
+        <item>Max level at 67 degrees</item>
+        <item>Max level at 68 degrees</item>
+        <item>Max level at 69 degrees</item>
+        <item>Max level at 70 degrees</item>
+        <item>Max level at 71 degrees</item>
+        <item>Max level at 72 degrees</item>
+        <item>Max level at 73 degrees</item>
+        <item>Max level at 74 degrees</item>
+        <item>Max level at 75 degrees (default)</item>
+        <item>Max level at 76 degrees</item>
+        <item>Max level at 77 degrees</item>
+        <item>Max level at 78 degrees</item>
+        <item>Max level at 79 degrees</item>
+        <item>Max level at 80 degrees</item>
+        <item>Max level at 81 degrees</item>
+        <item>Max level at 82 degrees</item>
+        <item>Max level at 83 degrees</item>
+        <item>Max level at 84 degrees</item>
+        <item>Max level at 85 degrees</item>
+        <item>Max level at 86 degrees</item>
+        <item>Max level at 87 degrees</item>
+        <item>Max level at 88 degrees</item>
+        <item>Max level at 89 degrees</item>
+        <item>Max level at 90 degrees</item>
+        <item>Max level at 91 degrees</item>
+        <item>Max level at 92 degrees</item>
+        <item>Max level at 93 degrees</item>
+        <item>Max level at 94 degrees</item>
+        <item>Max level at 95 degrees</item>
+        <item>Max level at 96 degrees</item>
+        <item>Max level at 97 degrees</item>
+        <item>Max level at 98 degrees</item>
+        <item>Max level at 99 degrees</item>
+        <item>Max level at 100 degrees</item>
+        <item>Max level at 101 degrees</item>
+        <item>Max level at 102 degrees</item>
+        <item>Max level at 103 degrees</item>
+        <item>Max level at 104 degrees</item>
+        <item>Max level at 105 degrees</item>
+        <item>Max level at 106 degrees</item>
+        <item>Max level at 107 degrees</item>
+        <item>Max level at 108 degrees</item>
+        <item>Max level at 109 degrees</item>
+        <item>Max level at 110 degrees</item>
+        <item>Max level at 111 degrees</item>
+        <item>Max level at 112 degrees</item>
+        <item>Max level at 113 degrees</item>
+        <item>Max level at 114 degrees</item>
+        <item>Max level at 115 degrees</item>
+        <item>Max level at 116 degrees</item>
+        <item>Max level at 117 degrees</item>
+        <item>Max level at 118 degrees</item>
+        <item>Max level at 119 degrees</item>
+        <item>Max level at 120 degrees</item>
+        <item>Max level at 121 degrees</item>
+        <item>Max level at 122 degrees</item>
+        <item>Max level at 123 degrees</item>
+        <item>Max level at 124 degrees</item>
+        <item>Max level at 125 degrees</item>
+        <item>Max level at 126 degrees</item>
+        <item>Max level at 127 degrees</item>
+        <item>Max level at 128 degrees</item>
+        <item>Max level at 129 degrees</item>
+        <item>Max level at 130 degrees</item>
+        <item>Max level at 131 degrees</item>
+        <item>Max level at 132 degrees</item>
+        <item>Max level at 133 degrees</item>
+        <item>Max level at 134 degrees</item>
+        <item>Max level at 135 degrees</item>
+        <item>Max level at 136 degrees</item>
+        <item>Max level at 137 degrees</item>
+        <item>Max level at 138 degrees</item>
+        <item>Max level at 139 degrees</item>
+        <item>Max level at 140 degrees</item>
+        <item>Max level at 141 degrees</item>
+        <item>Max level at 142 degrees</item>
+        <item>Max level at 143 degrees</item>
+        <item>Max level at 144 degrees</item>
+        <item>Max level at 145 degrees</item>
+        <item>Max level at 146 degrees</item>
+        <item>Max level at 147 degrees</item>
+        <item>Max level at 148 degrees</item>
+        <item>Max level at 149 degrees</item>
+        <item>Max level at 150 degrees</item>
+        <item>Max level at 151 degrees</item>
+        <item>Max level at 152 degrees</item>
+        <item>Max level at 153 degrees</item>
+        <item>Max level at 154 degrees</item>
+        <item>Max level at 155 degrees</item>
+        <item>Max level at 156 degrees</item>
+        <item>Max level at 157 degrees</item>
+        <item>Max level at 158 degrees</item>
+        <item>Max level at 159 degrees</item>
+        <item>Max level at 160 degrees</item>
+        <item>Max level at 161 degrees</item>
+        <item>Max level at 162 degrees</item>
+        <item>Max level at 163 degrees</item>
+        <item>Max level at 164 degrees</item>
+        <item>Max level at 165 degrees</item>
+        <item>Max level at 166 degrees</item>
+        <item>Max level at 167 degrees</item>
+        <item>Max level at 168 degrees</item>
+        <item>Max level at 169 degrees</item>
+        <item>Max level at 170 degrees</item>
+        <item>Max level at 171 degrees</item>
+        <item>Max level at 172 degrees</item>
+        <item>Max level at 173 degrees</item>
+        <item>Max level at 174 degrees</item>
+        <item>Max level at 175 degrees</item>
+        <item>Max level at 176 degrees</item>
+        <item>Max level at 177 degrees</item>
+        <item>Max level at 178 degrees</item>
+        <item>Max level at 179 degrees</item>
+        <item>Max level at 180 degrees</item>
+        <item>Max level at 270 degrees</item>
+        <item>Max level at 360 degrees</item>
+        <item>Max level at 540 degrees</item>
+        <item>Max level at 720 degrees</item>
+        <item>Max level at 900 degrees</item>
+        <item>Max level at 1080 degrees</item>
+    </string-array>
+    <string-array name="pref_wheel_scale_entry_values">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+        <item>12</item>
+        <item>13</item>
+        <item>14</item>
+        <item>15</item>
+        <item>16</item>
+        <item>17</item>
+        <item>18</item>
+        <item>19</item>
+        <item>20</item>
+        <item>21</item>
+        <item>22</item>
+        <item>23</item>
+        <item>24</item>
+        <item>25</item>
+        <item>26</item>
+        <item>27</item>
+        <item>28</item>
+        <item>29</item>
+        <item>30</item>
+        <item>31</item>
+        <item>32</item>
+        <item>33</item>
+        <item>34</item>
+        <item>35</item>
+        <item>36</item>
+        <item>37</item>
+        <item>38</item>
+        <item>39</item>
+        <item>40</item>
+        <item>41</item>
+        <item>42</item>
+        <item>43</item>
+        <item>44</item>
+        <item>45</item>
+        <item>46</item>
+        <item>47</item>
+        <item>48</item>
+        <item>49</item>
+        <item>50</item>
+        <item>51</item>
+        <item>52</item>
+        <item>53</item>
+        <item>54</item>
+        <item>55</item>
+        <item>56</item>
+        <item>57</item>
+        <item>58</item>
+        <item>59</item>
+        <item>60</item>
+        <item>61</item>
+        <item>62</item>
+        <item>63</item>
+        <item>64</item>
+        <item>65</item>
+        <item>66</item>
+        <item>67</item>
+        <item>68</item>
+        <item>69</item>
+        <item>70</item>
+        <item>71</item>
+        <item>72</item>
+        <item>73</item>
+        <item>74</item>
+        <item>75</item>
+        <item>76</item>
+        <item>77</item>
+        <item>78</item>
+        <item>79</item>
+        <item>80</item>
+        <item>81</item>
+        <item>82</item>
+        <item>83</item>
+        <item>84</item>
+        <item>85</item>
+        <item>86</item>
+        <item>87</item>
+        <item>88</item>
+        <item>89</item>
+        <item>90</item>
+        <item>91</item>
+        <item>92</item>
+        <item>93</item>
+        <item>94</item>
+        <item>95</item>
+        <item>96</item>
+        <item>97</item>
+        <item>98</item>
+        <item>99</item>
+        <item>100</item>
+        <item>101</item>
+        <item>102</item>
+        <item>103</item>
+        <item>104</item>
+        <item>105</item>
+        <item>106</item>
+        <item>107</item>
+        <item>108</item>
+        <item>109</item>
+        <item>110</item>
+        <item>111</item>
+        <item>112</item>
+        <item>113</item>
+        <item>114</item>
+        <item>115</item>
+        <item>116</item>
+        <item>117</item>
+        <item>118</item>
+        <item>119</item>
+        <item>120</item>
+        <item>121</item>
+        <item>122</item>
+        <item>123</item>
+        <item>124</item>
+        <item>125</item>
+        <item>126</item>
+        <item>127</item>
+        <item>128</item>
+        <item>129</item>
+        <item>130</item>
+        <item>131</item>
+        <item>132</item>
+        <item>133</item>
+        <item>134</item>
+        <item>135</item>
+        <item>136</item>
+        <item>137</item>
+        <item>138</item>
+        <item>139</item>
+        <item>140</item>
+        <item>141</item>
+        <item>142</item>
+        <item>143</item>
+        <item>144</item>
+        <item>145</item>
+        <item>146</item>
+        <item>147</item>
+        <item>148</item>
+        <item>149</item>
+        <item>150</item>
+        <item>151</item>
+        <item>152</item>
+        <item>153</item>
+        <item>154</item>
+        <item>155</item>
+        <item>156</item>
+        <item>157</item>
+        <item>158</item>
+        <item>159</item>
+        <item>160</item>
+        <item>161</item>
+        <item>162</item>
+        <item>163</item>
+        <item>164</item>
+        <item>165</item>
+        <item>166</item>
+        <item>167</item>
+        <item>168</item>
+        <item>169</item>
+        <item>170</item>
+        <item>171</item>
+        <item>172</item>
+        <item>173</item>
+        <item>174</item>
+        <item>175</item>
+        <item>176</item>
+        <item>177</item>
+        <item>178</item>
+        <item>179</item>
+        <item>180</item>
+        <item>270</item>
+        <item>360</item>
+        <item>540</item>
+        <item>720</item>
+        <item>900</item>
+        <item>1080</item>
+    </string-array>
+    <string-array name="pref_screen_zero_orientation">
+        <item>Auto</item>
+        <item>Screen faces on top</item>
+        <item>Screen faces on your body</item>
+    </string-array>
+    <string-array name="pref_screen_zero_orientation_values">
+        <item>auto</item>
+        <item>top</item>
+        <item>body</item>
+    </string-array>
+    <string-array name="pref_pedals_action_entries">
+        <item>Not choosen</item>
+        <item>Accelaration</item>
+        <item>Break</item>
+        <item>Button 1 (gear up)</item>
+        <item>Button 2 (gear down)</item>
+        <item>Button 3</item>
+        <item>Button 4</item>
+        <item>Button 5</item>
+        <item>Button 6</item>
+        <item>Button 7</item>
+        <item>Button 8</item>
+    </string-array>
+    <string-array name="pref_pedals_action_values">
+        <item>0</item>
+        <item>-1</item>
+        <item>-2</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+    </string-array>
+
+    <string-array name="pref_pedals_buttons_entries">
+        <item>Not choosen</item>
+        <item>Button 1 (gear up)</item>
+        <item>Button 2 (gear down)</item>
+        <item>Button 3</item>
+        <item>Button 4</item>
+        <item>Button 5</item>
+        <item>Button 6</item>
+        <item>Button 7</item>
+        <item>Button 8</item>
+    </string-array>
+    <string-array name="pref_pedals_buttons_values">
+        <item>0</item>
+         <item>1</item>
+         <item>2</item>
+         <item>3</item>
+         <item>4</item>
+         <item>5</item>
+         <item>6</item>
+         <item>7</item>
+         <item>8</item>
+    </string-array>
+
+    <string-array name="pref_pedals_click_swipe_limit_entries">
+        <item>0 mm</item>
+        <item>0.125 mm</item>
+        <item>0.25 mm</item>
+        <item>0.5 mm (default)</item>
+        <item>0.75 mm</item>
+        <item>1.0 mm</item>
+        <item>1.25 mm</item>
+        <item>1.5 mm</item>
+        <item>1.75 mm</item>
+        <item>2.0 mm</item>
+        <item>2.25 mm</item>
+        <item>2.5 mm</item>
+        <item>2.75 mm</item>
+        <item>3.0 mm</item>
+        <item>3.5 mm</item>
+        <item>4.0 mm</item>
+    </string-array>
+    <string-array name="pref_pedals_click_swipe_limit_entry_values">
+        <item>0</item>
+        <item>125</item>
+        <item>250</item>
+        <item>500</item>
+        <item>750</item>
+        <item>1000</item>
+        <item>1250</item>
+        <item>1500</item>
+        <item>1750</item>
+        <item>2000</item>
+        <item>2250</item>
+        <item>2500</item>
+        <item>2750</item>
+        <item>3000</item>
+        <item>3500</item>
+        <item>4000</item>
+    </string-array>
+    <string-array name="pref_pedals_click_timeout_entries">
+        <item>0.05 sec</item>
+        <item>0.1 sec</item>
+        <item>0.2 sec</item>
+        <item>0.25 sec (default)</item>
+        <item>0.3 sec</item>
+        <item>0.4 sec</item>
+        <item>0.5 sec</item>
+        <item>0.6 sec</item>
+        <item>0.7 sec</item>
+        <item>0.8 sec</item>
+        <item>0.9 sec</item>
+        <item>1.0 sec</item>
+        <item>unlimited</item>
+    </string-array>
+    <string-array name="pref_pedals_click_timeout_entry_values">
+        <item>50</item>
+        <item>100</item>
+        <item>200</item>
+        <item>250</item>
+        <item>300</item>
+        <item>400</item>
+        <item>500</item>
+        <item>600</item>
+        <item>700</item>
+        <item>800</item>
+        <item>900</item>
+        <item>1000</item>
+        <item>1000000</item>
+    </string-array>
+
+    <string-array name="wifi_protocol_entries">
+        <item>UDP + TCP</item>
+        <item>TCP only</item>
+    </string-array>
+
+    <string-array name="wifi_protocol_entry_values">
+        <item>0</item>
+        <item>1</item>
+    </string-array>
+
+
+    <string name="title_activity_activity_main">ActivityMain</string>
+    <string name="title_activity_activity_help">Touch Racer - Help</string>
+    
+    <string name="main_waiting"><b>Make connection with a Windows PC via Wi-Fi</b></string>
+    <string name="main_waiting_bluetooth"><b>Make connection with a Windows PC via Bluetooth</b></string>
+    <string name="main_waiting_usb"><b>Make connection with a Windows PC via USB</b></string>
+    <string name="main_connected"><b>Connection with computer established</b></string>
+    <string name="calibrate_accelerometer"><u>Calibrate accelerometer</u> for better steering accuracy.</string>
+
+</resources>

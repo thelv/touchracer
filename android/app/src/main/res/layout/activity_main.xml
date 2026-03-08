@@ -1,0 +1,412 @@
+<ru.thelv.joy.LayoutCustomDrawOnTop xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:id="@+id/draw_layout"
+    android:background="#ffffff">
+
+	<ru.thelv.joy.TouchInterceptLayout
+		android:id="@+id/touch_intercept_layout"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent">
+
+		<RelativeLayout
+			android:id="@+id/touch_intercept_under_layout"
+			android:layout_width="match_parent"
+			android:layout_height="match_parent">
+
+			<RelativeLayout
+				android:id="@+id/connection_type"
+				android:layout_width="match_parent"
+				android:layout_height="37dp"
+				android:background="@drawable/border_bottom"
+				android:gravity="top"
+				android:paddingLeft="12dp"
+				android:paddingTop="8dp"
+				android:paddingRight="12dp">
+
+				<TextView
+					android:id="@+id/textView1"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:gravity="center_vertical"
+					android:text="@string/connection_type_choose"
+					android:textColor="#000000"
+					android:textSize="14sp" />
+			</RelativeLayout>
+
+			<LinearLayout
+				android:id="@+id/tabs"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_alignParentEnd="true"
+				android:layout_alignParentRight="true"
+				android:layout_marginEnd="350dp"
+				android:layout_marginRight="12dp"
+				android:orientation="horizontal">
+
+				<TextView style="@style/tab" android:text="Wi-Fi" />
+				<TextView style="@style/tab" android:text="Bluetooth" />
+				<TextView style="@style/tab" android:text="USB" />
+
+			</LinearLayout>
+
+			<ViewFlipper
+				android:id="@+id/viewFlipper"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_below="@+id/connection_type"
+				android:layout_alignParentBottom="true"
+				android:autoStart="false"
+				tools:context=".ActivityMain">
+
+				<!--  <RelativeLayout
+				android:layout_width="match_parent"
+				android:layout_height="match_parent"
+				android:paddingBottom="@dimen/activity_vertical_margin"
+				android:paddingLeft="@dimen/activity_horizontal_margin"
+				android:paddingRight="@dimen/activity_horizontal_margin"
+				android:paddingTop="@dimen/activity_vertical_margin" >
+
+			 <TextView
+				android:id="@+id/textView1"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="@string/hello_world" />
+
+
+			 <Button
+				android:id="@+id/button1"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_alignParentBottom="true"
+				android:layout_alignParentRight="true"
+				android:layout_marginBottom="0dp"
+				android:layout_marginRight="0dp"
+				android:onClick="click"
+				android:text="Next>>" />
+
+			<LinearLayout
+				android:orientation="horizontal"
+				android:id="@+id/webViewCont"
+				android:layout_marginTop="7dp"
+				android:layout_marginRight="7dp"
+				android:layout_width="wrap_content"
+				android:layout_height="fill_parent"
+				android:layout_alignParentLeft="true"
+				android:layout_toLeftOf="@+id/button1"
+				android:layout_alignParentBottom="true"
+				android:layout_below="@+id/textView1" >
+
+			</LinearLayout>
+
+			</RelativeLayout> -->
+
+				<RelativeLayout
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:paddingLeft="12dp"
+					android:paddingTop="10dp"
+					android:paddingRight="12dp"
+					android:paddingBottom="10dp">
+
+					<TextView
+						android:id="@+id/textView3"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="0.5dp"
+						android:text="@string/main_waiting"
+						android:textColor="#000000"
+						android:textSize="14sp" />
+
+
+					<LinearLayout
+						android:id="@+id/main_waiting_web_view"
+						android:layout_width="wrap_content"
+						android:layout_height="fill_parent"
+						android:layout_below="@+id/textView3"
+						android:layout_alignParentLeft="true"
+						android:layout_alignParentBottom="true"
+						android:orientation="horizontal">
+
+					</LinearLayout>
+
+				</RelativeLayout>
+
+				<RelativeLayout
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:paddingLeft="12dp"
+					android:paddingTop="10dp"
+					android:paddingRight="12dp"
+					android:paddingBottom="0dp">
+
+					<TextView
+						android:id="@+id/textView5"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="0.5dp"
+						android:text="@string/main_waiting_bluetooth"
+						android:textColor="#000"
+						android:textSize="14sp" />
+
+
+					<LinearLayout
+						android:id="@+id/main_waiting_bluetooth_web_view"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_above="@+id/connection_bluetooth_connection_button"
+						android:layout_below="@+id/textView5"
+						android:layout_alignParentLeft="true"
+						android:layout_marginBottom="3dp"
+						android:orientation="horizontal"
+						android:visibility="visible">
+
+					</LinearLayout>
+
+					<TextView
+						android:id="@+id/connection_bluetooth_connection_button"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_alignParentRight="true"
+						android:layout_alignParentBottom="true"
+						android:layout_marginRight="0dp"
+						android:layout_marginBottom="10dp"
+						android:onClick="buttonBluetooth"
+						android:text="Choose paired device to connect"
+						android:textColor="#2244d7"
+						android:textSize="16sp"
+						android:visibility="visible" />
+
+					<TextView
+						android:id="@+id/connection_bluetooth_connecting_button"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_alignParentRight="true"
+						android:layout_alignParentBottom="true"
+						android:layout_marginLeft="-4dp"
+						android:layout_marginRight="0dp"
+						android:layout_marginBottom="10dp"
+						android:onClick="buttonBluetooth"
+						android:text="Connecting..."
+						android:textColor="#2244d7"
+						android:textSize="16sp"
+						android:visibility="gone"
+						tools:visibility="gone" />
+
+				</RelativeLayout>
+
+				<RelativeLayout
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:paddingLeft="12dp"
+					android:paddingTop="10dp"
+					android:paddingRight="12dp"
+					android:paddingBottom="10dp">
+
+					<TextView
+						android:id="@+id/textView3usb"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="0.5dp"
+						android:text="@string/main_waiting_usb"
+						android:textColor="#000000"
+						android:textSize="14sp" />
+
+
+					<LinearLayout
+						android:id="@+id/main_waiting_usb_web_view"
+						android:layout_width="wrap_content"
+						android:layout_height="fill_parent"
+						android:layout_below="@+id/textView3usb"
+						android:layout_alignParentLeft="true"
+						android:layout_alignParentBottom="true"
+						android:orientation="horizontal">
+
+					</LinearLayout>
+
+				</RelativeLayout>
+
+				<RelativeLayout
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:paddingLeft="12dp"
+					android:paddingTop="10dp"
+					android:paddingRight="12dp">
+
+
+					<TextView
+						android:id="@+id/textView4"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="0.5dp"
+						android:text="@string/main_connected"
+						android:textColor="#000000"
+						android:textSize="14sp"
+						android:visibility="visible" />
+
+					<LinearLayout
+						android:id="@+id/connected_tabs"
+						android:layout_width="match_parent"
+						android:layout_height="38dp"
+						android:layout_below="@+id/textView4"
+						android:layout_alignParentLeft="true"
+						android:height="38dp"
+						android:background="@drawable/connected_tabs_background"
+						android:orientation="horizontal">
+
+						<TextView
+							style="@style/tab"
+							android:layout_marginLeft="1dp"
+							android:text="How to drive" />
+
+						<TextView
+							style="@style/tab"
+							android:text="How to shift gears" />
+
+						<TextView
+							style="@style/tab"
+							android:text="How to assign axes and buttons" />
+
+					</LinearLayout>
+
+					<ViewFlipper
+						android:id="@+id/connected_view_flipper"
+						android:layout_width="match_parent"
+						android:layout_height="match_parent"
+						android:layout_below="@id/connected_tabs">
+
+						<RelativeLayout
+							android:id="@+id/main_connected_web_view"
+							android:layout_width="match_parent"
+							android:layout_height="match_parent"
+							android:layout_alignParentBottom="true"
+							android:layout_marginLeft="-12dp"
+							android:layout_marginTop="0dp"
+							android:layout_marginRight="-12dp"
+							android:orientation="horizontal">
+
+						</RelativeLayout>
+
+						<RelativeLayout
+							android:id="@+id/main_connected_gears_web_view"
+							android:layout_width="match_parent"
+							android:layout_height="match_parent"
+							android:layout_alignParentBottom="true"
+							android:layout_marginLeft="-12dp"
+							android:layout_marginTop="0dp"
+							android:layout_marginRight="-12dp"
+							android:orientation="horizontal">
+
+						</RelativeLayout>
+
+						<RelativeLayout
+							android:id="@+id/main_connected_buttons_web_view"
+							android:layout_width="match_parent"
+							android:layout_height="match_parent"
+							android:layout_alignParentBottom="true"
+							android:layout_marginLeft="-12dp"
+							android:layout_marginTop="0dp"
+							android:layout_marginRight="-12dp"
+							android:orientation="horizontal">
+
+						</RelativeLayout>
+
+					</ViewFlipper>
+
+					<TextView
+						android:id="@+id/game_start_button"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_alignParentLeft="false"
+						android:layout_alignParentRight="true"
+						android:layout_alignParentBottom="true"
+						android:layout_marginBottom="10dp"
+						android:minWidth="0dp"
+						android:minHeight="0dp"
+						android:onClick="buttonGameStart"
+						android:text="Start playing"
+						android:textColor="#2244d7"
+						android:textSize="16sp" />
+
+					<TextView
+						android:id="@+id/settings_button"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_alignParentBottom="true"
+						android:layout_marginRight="19dp"
+						android:layout_marginBottom="10dp"
+						android:layout_toLeftOf="@id/game_start_button"
+						android:minWidth="0dp"
+						android:minHeight="0dp"
+						android:onClick="buttonSettings"
+						android:text="Settings"
+						android:textColor="#2244d7"
+						android:textSize="16sp" />
+
+
+					<LinearLayout
+						android:layout_width="match_parent"
+						android:layout_height="match_parent"
+						android:layout_weight="1"
+						android:visibility="gone">
+
+						<LinearLayout
+							android:id="@+id/left_panel1"
+							android:layout_width="0dp"
+							android:layout_height="match_parent"
+							android:layout_weight="1"
+							android:orientation="horizontal">
+
+						</LinearLayout>
+
+						<LinearLayout
+							android:id="@+id/right_panel1"
+							android:layout_width="0dp"
+							android:layout_height="match_parent"
+							android:layout_weight="1"
+							android:orientation="horizontal">
+
+						</LinearLayout>
+
+					</LinearLayout>
+
+				</RelativeLayout>
+
+
+				<RelativeLayout
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:paddingLeft="13dp"
+					android:paddingTop="10dp"
+					android:paddingRight="13dp"
+					android:paddingBottom="10dp">
+
+					<CheckBox
+						android:id="@+id/bothConnectionsCheckBox"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginLeft="-8dp"
+						android:layout_marginTop="-8dp"
+						android:layout_marginBottom="-8dp"
+						android:text="Allow simultaneous wi-fi and bluetooth connections"
+						android:textSize="14sp" />
+
+					<LinearLayout
+						android:id="@+id/main_both_connections_web_view"
+						android:layout_width="wrap_content"
+						android:layout_height="fill_parent"
+						android:layout_below="@+id/bothConnectionsCheckBox"
+						android:layout_alignParentLeft="true"
+						android:layout_alignParentBottom="true"
+						android:layout_marginTop="10dp"
+						android:background="@drawable/border"
+						android:orientation="horizontal">
+
+					</LinearLayout>
+
+				</RelativeLayout>
+			</ViewFlipper>
+		</RelativeLayout>
+	</ru.thelv.joy.TouchInterceptLayout>
+</ru.thelv.joy.LayoutCustomDrawOnTop>

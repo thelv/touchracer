@@ -1,0 +1,16 @@
+GPL3 License Exceptions for Touch Racer
+
+1. The original creator Vasiliy Shirkin (thelv) retains the right to 
+use this codebase in proprietary commercial products without disclosure 
+of additional modifications.
+
+2. Graphical assets (icons, images, illustrations) in any location 
+within the project may be replaced with proprietary alternatives 
+without disclosure. Proprietary assets must not be published 
+alongside this codebase to remain proprietary.
+
+3. Code related to monetization (advertising, in-app purchases,
+donations, premium features) may be kept proprietary without disclosure.
+Such code must not be published alongside this codebase to remain
+proprietary. All features of the application must remain fully functional
+in the published open source version without requiring any proprietary code.

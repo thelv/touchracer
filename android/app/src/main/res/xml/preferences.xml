@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+
+        android:key="notifications_category"
+        android:title="Main">
+        <ListPreference
+            android:key="wheel_sensor"
+            android:entries="@array/pref_wheel_sensor_entries"
+            android:entryValues="@array/pref_wheel_sensor_entry_values"
+            android:title="Steering sensor"
+            android:summary=""
+            android:defaultValue="accelerometer">
+        </ListPreference>
+        <ListPreference
+            android:key="wheel_scale"
+            android:entries="@array/pref_wheel_scale_entries"
+            android:entryValues="@array/pref_wheel_scale_entry_values"
+            android:title="Steering sensitivity"
+            android:summary=""
+            android:defaultValue="75">
+        </ListPreference>
+        <ListPreference
+            android:key="pedals_throttle_scale"
+            android:entries="@array/pref_pedals_throttle_scale_entries"
+            android:entryValues="@array/pref_pedals_throttle_scale_entry_values"
+            android:title="Accelerator and break sensitivity"
+            android:summary=""
+            android:defaultValue="20">
+        </ListPreference>
+        <PreferenceScreen
+            android:key=""
+            android:summary="Change if your clicks considered as swipes"
+            android:title="Clicks sensitivity">
+            <ListPreference
+                android:key="pedals_click_swipe_limit"
+                android:entries="@array/pref_pedals_click_swipe_limit_entries"
+                android:entryValues="@array/pref_pedals_click_swipe_limit_entry_values"
+                android:title="Consider swipe as click if it shorter then"
+                android:summary=""
+                android:defaultValue="500">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_click_timeout"
+                android:entries="@array/pref_pedals_click_timeout_entries"
+                android:entryValues="@array/pref_pedals_click_timeout_entry_values"
+                android:title="Click should not be longer then"
+                android:summary=""
+                android:defaultValue="250">
+            </ListPreference>
+        </PreferenceScreen>
+        <ListPreference
+            android:key="screen_zero_orientation"
+            android:entries="@array/pref_screen_zero_orientation"
+            android:entryValues="@array/pref_screen_zero_orientation_values"
+            android:title="Phone orientation for zero position"
+            android:summary=""
+            android:defaultValue="auto">
+        </ListPreference>
+
+    </PreferenceCategory>
+    <PreferenceCategory
+
+        android:key="notifications_category"
+        android:title="Assign axes and buttons">
+        <PreferenceScreen
+            android:key=""
+            android:summary="Set actions (accelerating or breaking) for swipes in all directions"
+            android:title="Actions for swipes on the right side">
+
+            <!--    <ListPreference
+                   android:key="pedals_action_right_click"
+                   android:entries="@array/pref_pedals_action_entries"
+                   android:entryValues="@array/pref_pedals_action_values"
+                   android:title="Just click"
+                   android:summary=""
+                   android:defaultValue="0">
+               </ListPreference>
+               -->
+            <ListPreference
+                android:key="pedals_action_right_top"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Top"
+                android:summary=""
+                android:defaultValue="-1">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_right_top_right"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Top-right"
+                android:summary=""
+                android:defaultValue="-1">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_right_right"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Right"
+                android:summary=""
+                android:defaultValue="0">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_right_down_right"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Down-right"
+                android:summary=""
+                android:defaultValue="0">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_right_down"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Down"
+                android:summary=""
+                android:defaultValue="-1">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_right_down_left"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Down-left"
+                android:summary=""
+                android:defaultValue="-1">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_right_left"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Left"
+                android:summary=""
+                android:defaultValue="0">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_right_top_left"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Top-left"
+                android:summary=""
+                android:defaultValue="0">
+            </ListPreference>
+
+        </PreferenceScreen>
+
+        <PreferenceScreen
+            android:key=""
+            android:summary="Set actions (accelerating or breaking) for swipes in all directions"
+            android:title="Actions for swipes on the left side">
+
+            <!--  <ListPreference
+                  android:key="pedals_action_left_click"
+                  android:entries="@array/pref_pedals_action_entries"
+                  android:entryValues="@array/pref_pedals_action_values"
+                  android:title="Just click"
+                  android:summary=""
+                  android:defaultValue="0">
+              </ListPreference> -->
+
+            <ListPreference
+                android:key="pedals_action_left_top"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Top"
+                android:summary=""
+                android:defaultValue="-2">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_left_top_right"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Top-right"
+                android:summary=""
+                android:defaultValue="0">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_left_right"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Right"
+                android:summary=""
+                android:defaultValue="0">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_left_down_right"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Down-right"
+                android:summary=""
+                android:defaultValue="-2">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_left_down"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Down"
+                android:summary=""
+                android:defaultValue="-2">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_left_down_left"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Down-left"
+                android:summary=""
+                android:defaultValue="0">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_left_left"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Left"
+                android:summary=""
+                android:defaultValue="0">
+            </ListPreference>
+            <ListPreference
+                android:key="pedals_action_left_top_left"
+                android:entries="@array/pref_pedals_action_entries"
+                android:entryValues="@array/pref_pedals_action_values"
+                android:title="Top-left"
+                android:summary=""
+                android:defaultValue="-2">
+            </ListPreference>
+
+        </PreferenceScreen>
+        <ListPreference
+            android:key="pedals_action_right_click"
+            android:entries="@array/pref_pedals_buttons_entries"
+            android:entryValues="@array/pref_pedals_buttons_values"
+            android:title="Action for click on the right side"
+            android:summary=""
+            android:defaultValue="2">
+        </ListPreference>
+        <ListPreference
+            android:key="pedals_action_left_click"
+            android:entries="@array/pref_pedals_buttons_entries"
+            android:entryValues="@array/pref_pedals_buttons_values"
+            android:title="Action for click on the left side"
+            android:summary=""
+            android:defaultValue="1">
+        </ListPreference>
+        <ListPreference
+            android:key="pedals_action_volume_up"
+            android:entries="@array/pref_pedals_buttons_entries"
+            android:entryValues="@array/pref_pedals_buttons_values"
+            android:title="Action for VOLUME UP button"
+            android:summary=""
+            android:defaultValue="0">
+        </ListPreference>
+        <ListPreference
+            android:key="pedals_action_volume_down"
+            android:entries="@array/pref_pedals_buttons_entries"
+            android:entryValues="@array/pref_pedals_buttons_values"
+            android:title="Action for VOLUME DOWN button"
+            android:summary=""
+            android:defaultValue="0">
+        </ListPreference>
+        <ListPreference
+            android:key="pedals_action_back"
+            android:entries="@array/pref_pedals_buttons_entries"
+            android:entryValues="@array/pref_pedals_buttons_values"
+            android:title="Action for BACK button (long press for actual go BACK)"
+            android:summary=""
+            android:defaultValue="0">
+        </ListPreference>
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:key="notifications_category"
+        android:title="Other">
+        <ListPreference
+            android:key="wifi_protocol"
+            android:entries="@array/wifi_protocol_entries"
+            android:entryValues="@array/wifi_protocol_entry_values"
+            android:title="Wi-Fi connection protocol"
+            android:summary=""
+            android:defaultValue="1">
+        </ListPreference>
+        <CheckBoxPreference
+            android:defaultValue="true"
+            android:key="stat_enabled"
+            android:summary=""
+            android:title="Send anonymous usage statistics to the developers" />
+        <CheckBoxPreference
+            android:defaultValue="false"
+            android:key="www_load_disabled"
+            android:summary="Choose it if you want max privacy"
+            android:title="Do not load and show user instructions" />
+        <Preference android:title="Privacy policy"
+            android:summary="www.touchracer.com/privacy_policy.html (click to open)"
+            >
+            <intent android:action="android.intent.action.VIEW"
+                android:data="https://www.touchracer.com/privacy_policy.html"/>
+        </Preference>
+    </PreferenceCategory>
+</PreferenceScreen>
